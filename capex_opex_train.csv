@@ -1,0 +1,1329 @@
+task_subject,hours,task_type,task_status,work_description,target
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внести исправления в формат json для загрузки правил обнаружения ПО,6.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Разработка скрипта получение дельты,2.0,Task,CODE_REVIEW,"статус ""Ревью кода""",CAPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Избавиться от неиспользуемых полей в таблице ""Computers""",4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Разработка схем хранения данных,2.0,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[frontend]. Деревья объектов. 422 ошибка во время поиска при наличии более 25 объектов в поисках-выпадающих списках,8.0,Bug,WAITING_TESTING,"статус ""Разработка""",OPEX
+[API] Правила коллекции. Можно создать 51-е правило и 51-е условие правила,0.75,Bug,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Внутренние оценки реализации по требованиям от Лукойл,OPEX
+[system-component] Ошибка сбора кастомных grains после первой установки acm-config-tool-minion,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+Административные задачи PRODUCT,3.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Репозитории: автотесты,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,4.0,Bug,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние задачи PRODUCT,5.0,Epic,OPEN,Подготовка в Ревью. Правка багов. Внутренние встречи,OPEX
+Реализация mvp для синхронизации паролей,8.83333333333333,Task,IN_PROGRESS,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[frontend] Корректировка вкладки ""Соответствие профилю""",1.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[MD] Обновление СЦ X.X.X (2-я итерация),6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[frontend] Шаги профиля управления ПО. При отсутствии объектов отображается заглушка ""Данные отсутствуют""",8.0,Bug,WAITING_TESTING,"статус ""Разработка""",CAPEX
+[QA] Регресс RC Наборы возможностей: ручной,7.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA][system-component] Исправить механизм синхронизации репозиториев со статусом unknown,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,2.0,Bug,ACCEPTANCE,"статус ""Разработка""",OPEX
+[system-component] Перенести обработчик сохранения результата профиля из модуля компьютеров,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исправление проверок работы с репозиториями и профилями первичной установки ОС,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[system-component] Избавиться от неиспользуемых полей в таблице ""Computers""",4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование назначения возможностей по категории Коллекции,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Формирование плана тестирования X.X.X,4.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Погружение и общения,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Профили управления ПО: Ручной,1.75,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили управления ПО (ч2): ручной API,2.83333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,5.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Наборы возможностей (автотесты),5.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Наборы возможностей: ручной API,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[automation] Доработка поиска сущностей в api steps,5.0,Task,CODE_REVIEW,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+Тестирование обновления PRODUCT (X.X.X-->X.X.X),1.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[system-component] Изменить правила дебианизации пакета,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Обучение и повышение квалификации,4.0,Task,BACKLOG,изучал python (реализация регэкспов),OPEX
+[QA] Смоук тест Master Наборы возможностей (автотесты),2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Перенос репозиториев с документацией в новый проект ,2.0,Task,COMPLETED,Работа над запросом TASK-ID,CAPEX
+Создать тестовые данные на стенде RC X.X.X,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[backend] Компьютеры. Разрешены цифры в сетевом имени компьютера, начиная со второй метки",0.166666666666666,Bug,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.0,Task,BACKLOG,daily L3,OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Погружение и общения,OPEX
+Административные задачи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать документацию сервисов BFT,1.08333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[automation] Поддержка автотестов ,1.0,Task,ANALYSIS,"фикс по коллекциям для Кристины:
+https://git.astralinux.ru/projects/PRODUCT/repos/acm-integration-tests/pull-requests/514/commits/46412a33f620f8fb81218280ab06d8184e7483f0#core%2Fapi%2Fcollection_rules.py",OPEX
+ВКС для общения,1.0,Task,BACKLOG,daily L3,OPEX
+Разработка скрипта получение дельты,4.0,Task,CODE_REVIEW,"статус ""Ревью кода""",CAPEX
+[QA]Сформировать общие шаги к тест кейсу PRODUCT-T5479,2.33333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Актуализировать документацию сервисов BFT,1.08333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",4.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,4.0,Subtask,DONE,"статус ""На тестировании""",CAPEX
+Актуализация ПМИ X.X.X и X.X.X,1.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Актуализация РА для PRODUCT X.X.X,2.5,Task,BACKLOG,Актуализация РА для PRODUCT X.X.X,CAPEX
+[API] Профили установки ОС. Можно задать кастомные параметры с использованием спец. символов,1.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Компьютеры (ручной),2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[automation] Добавить док-стринги в api steps,5.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Ревью пулл-реквестов,1.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Компьютеры (ручной),1.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты Профили установки ОС ч1 RC X.X.X->X.X.X,1.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 2),6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,2.0,Bug,ACCEPTANCE,"статус ""Анализ""",OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+[QA] Смоук тестирование: автотесты (результаты 37 спринта RFT),4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] minion-id в событие acm.config.groups.summary-collected.v3,0.333333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[automation] Поддержка автотестов ,2.0,Task,ANALYSIS,Работа над запросом TASK-ID,OPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 1),8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+[system-component] Исправить схему RepoConfigCreatedV2Schema. ,2.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Коллекции: автотесты (FireFox),2.16666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Серверы: ручной,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"[QA][API] Коллекции. При создании коллекции  с таким же именем, как имя директории, получаем 500 ошибку.",0.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"Участие в мероприятиях ГК ""Астра""",2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[API] Коллекции. При удалении профиля объект коллекции игнорирует удаленные профили,0.75,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внести исправления в формат json для загрузки правил обнаружения ПО,6.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+"Правка раздела ""Профили первичной установки ОС"" СЦ",8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Сбор статистики и анализ,2.0,Task,BACKLOG,commit to fix-rbtaou-gendata in aldpro-backend,OPEX
+[system-component] После обновления миньона сервис не рестартует автоматически,1.33333333333333,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Актуализировать документацию сервисов BFT,1.33333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Тестирование контроля ACL по репозиториям и пакетам в части работ с дистрибутивами,8.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,1.33333333333333,Subtask,DONE,"статус ""Ревью кода""",CAPEX
+[management] Подгтовка презентаций PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Избавиться от неиспользуемых полей в таблице ""Computers""",2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Ознакомление с Графаной,OPEX
+[QA] Смоук автотесты Обнаружение ПО ч2 RC X.X.X->X.X.X,0.333333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Разработка скрипта получение дельты,4.0,Task,CODE_REVIEW,"статус ""Ревью кода""",CAPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.5,Task,BACKLOG,daily L3,OPEX
+"[system-component] Создать JOBS, выполняющий регистрацию пакетов",8.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.33333333333333,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+"Ревью ПМИ X.X.X: вычитать на предмет ошибок, описок",6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Разработка схем хранения данных,2.0,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+"Обучение, курсы ",2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+",OPEX
+[QA] Регресс RC Обнаружение ПО: ручной,1.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Работа с табелем PRODUCT,1.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка скрипта получение дельты,4.0,Task,CODE_REVIEW,"статус ""Ревью кода""",CAPEX
+[QA] Регресс RC Коллекции: ручной,5.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование негативных проверок test-framework API по профилям минорного обновления ОС,5.66666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Прочие активности PRODUCT,1.0,Task,BACKLOG,SR RFT 38,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Собеседования PRODUCT,1.0,Task,BACKLOG,"Собеседование (PERSON_NAME, системный аналитик PRODUCT)",OPEX
+[automation] Реализовать возможность удаления объектов с именем менее 3х символов,7.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование обновление версии миньона,0.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Создать схему для события ""отправлен список всех конфигураций репозиториев""",8.0,Subtask,CANCELLED,Работа над запросом TASK-ID,OPEX
+Разработка схем хранения данных,1.33333333333333,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Рефакторинг подсистемы NTP в домене под управлением ALD Pro,2.0,Epic,IN_PROGRESS,Работа над запросом TASK-ID,CAPEX
+[QA] Формирование тест-кейсов и тестирование применения профиля управления ПО на компьютерах в коллекции,2.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Убрать возможность установки пакетов из неподписанных репозиториев для профиля управления ПО,4.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.33333333333333,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+[QA] Смоук тест Release Лицензии: Ручной,0.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Итерация 3. Тестирование совместимости PRODUCT X.X.X с ALD PRO X.X.X (стенд в домене),6.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"[QA] Реализовать test-framework UI по вкладке ""Коллекции"" карточки компьютера",1.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Вынести все часто используемые переводы из всех словарей в общий словарь main, удалить не используемые локали",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+"FE. Реализовать тестовые локаторы для кнопок стрелок в состоянии ""блокирован""",2.66666666666666,Subtask,DONE,"статус ""Разработка""",CAPEX
+[QA] Смоук тест Master Обнаружение ПО (автотесты),1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Наборы возможностей (автотесты),0.666666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Исправить схему PackageConfigDeletedV2Schema,1.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 4),4.0,Task,ACCEPTANCE,"Проверка СЦ, подготовка комментариев и замечаний для исправления СЦ",CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[config] Реализовать запрос /api/v2/config/profiles/os-update/minor/{profile_uid}/computers,1.75,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Доработка Behave UI по репозиториям (основная логика: репозитории+дистрибутивы+пакеты),8.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Исследование Tantor DLH,0.833333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 1),8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[YAML] configurations/steps v2. Разделение методов создания и изменения шагов по типу,6.0,Task,CODE_REVIEW,Работа над запросом TASK-ID,CAPEX
+обновить acm-config-tool-minion для rc/vX.X.X,3.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Сбор статистики и анализ,5.0,Task,BACKLOG,разные работы на стенде cm,OPEX
+[QA] Тестирование API на получение списка компьютеров c результатами выполнения профилей,5.66666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Установочная встреча по DWH,OPEX
+Внутренние встречи PRODUCT,6.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Tantor DLH,1.66666666666666,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Дейли PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[QA] Тестирование установки ОС,0.333333333333333,Task,DONE,Работа над запросом TASK-ID,OPEX
+[automation] Получение if-match в методах,4.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Добавить схему на событие ""Активирован профиль минорного обновления ОС"".",0.0833333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,0.75,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] RC X.X.X->X.X.X Тестирование Мин. обновление ОС с разной версией ОС,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Репозиториии и пакеты(автотесты),6.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Создать тестовые данные на стенде RC X.X.X,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Работа с табелем PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 1),4.0,Task,WAITING_DEVELOPMENT,"Вычитка статей СЦ, подготовка комментариев для исправления",OPEX
+[backend] Коллекции. 500 ошибка при невалидном заполнении фильтров в ручке просмотра списка коллекций,3.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+API. Системные пользователи. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,4.0,Subtask,CANCELLED,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты Профиль мин. обновления ОС RC X.X.X->X.X.X,5.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.16666666666666,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Смоук тест Master Профили установки ОС (автотесты),5.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование test-framework API профилей минорного обновления ОС ,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"[frontend]. Директории. Заблокированы чекбоксы компьютеров в смежных таблицах во вкладке ""Компьютеры""",1.33333333333333,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Исследование Tantor DLH,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Разработать оптимизированную проверку валидации полей для форм,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[QA] Release. Доп. тестирование Профили минорного обновления ОС/Директории. Автотесты UI,8.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Обогатить событие об отклонении ранее принятого компьютера полем segment_uid,4.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[backend] В repos_changed неправильное значение параметра,0.0833333333333333,Bug,CANCELLED,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+Внутренние встречи PRODUCT,0.25,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"Разработка CI\CD
+Разработка reprpepro astralinux-base-X.X.X
+Деббагинг Osdeployment
+Разработка стандарта на стендах
+Разработка фикса для postinstall osdeployment
+Разработка housekeeping Bamboo, очисти disabled веток
+Сопровождение rc
+Сопровождение release
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+",OPEX
+[API] Коллекции. При удалении профиля объект коллекции игнорирует удаленные профили,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Ретро по итогам года 2024,OPEX
+ВКС для общения,2.0,Task,BACKLOG,Прямой эфир,OPEX
+Сбор статистики и анализ,5.0,Task,BACKLOG,работа по TASK-ID,OPEX
+Актуализировать документацию сервисов BFT,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Обновить UI СЦ (итериация 2),2.33333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[config] добавить поле minionID  в детальный отчет компьютера,0.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Master Обнаружение ПО (автотесты),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Исправить метод создания репозитория. ,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.33333333333333,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[QA] Регресс RC Профили мин. обновления ОС: автотесты (FireFox),5.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили управления ПО (ч1): ручной API,1.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[frontend] Выделение Дистрибутивов в отдельный подраздел СЦ ,2.66666666666666,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+[QA] Смоук тест Release Директории: автотесты,2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[API] Директории. 500 ошибка при удалении директории,0.166666666666666,Bug,BUILD_PREPARATION,Работа над запросом TASK-ID,OPEX
+"Вынести все часто используемые переводы из всех словарей в общий словарь main, удалить не используемые локали",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Исследование Tantor DLH,0.833333333333333,Subtask,ACCEPTANCE,"статус ""Анализ""",OPEX
+Внутренние задачи PRODUCT,2.0,Epic,OPEN,Влитие веток GFT в rc . Разрешение конфликтов,OPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Собеседования PRODUCT,1.5,Task,BACKLOG,Собеседование с PERSON_NAME на позицию системного аналитика в команду PRODUCT,OPEX
+[QA]  Тестирование API по работе с правилами коллекций,2.16666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Репозитории (ручной),8.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Удаление лишних пробелов в строковых типах данных,0.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Добавить модуль inventory.py в .deb пакет,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Тех.долг Сформировать недостающие тест-кейсы по сегментам,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[dramatiq] Не отключается лог о привязке компьютеров к обнаружению ПО,4.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Сегменты: ручной API,1.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.0,Task,BACKLOG,daily L3,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+"Обучение, курсы ",5.0,Task,BACKLOG,Обучение в Stellar,OPEX
+Актуализировать документацию сервисов BFT,1.33333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Исследование GreenPlum,0.166666666666666,Subtask,ACCEPTANCE,"статус ""Разработка""",OPEX
+[QA] Смоук автотесты Лицензии RC ч1 X.X.X->X.X.X,0.333333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"[СЦ] [frontend] Добавить статью ""Требования к управляемым компьютерам""",4.0,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Удалить блок с повторными попытками обработки RMQ сообщений через tenacity,2.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+[system-component]Очистка репозиториев профиля минорного обновления ОС на клиентах после деактивации профиля,0.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[management] Текст-приглашение на вебинар PRODUCT X.X.X,6.0,Subtask,ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+обновить acm-config-tool-minion для rc/vX.X.X,3.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Тестирование совместимости PRODUCT X.X.X с ALD PRO X.X.X (стенд вне домена),8.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[automation] Доработка выборки объектов менее 3х символов при флаге deleted,2.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Экстренная помощь вне процесса,0.5,Task,BACKLOG,проверил логи и сообшил о проблеме acm-стенда Павла,OPEX
+Административные задачи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализация РА для PRODUCT X.X.X,5.0,Task,BACKLOG,Проверка и актуализация РА для PRODUCT X.X.X,CAPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",2.0,Task,BACKLOG,Изучение курсов в Stellar,OPEX
+Развернуть стенд локальной разработки,8.0,Task,BACKLOG,Разворачивал стенд,OPEX
+[system-component] Внести доработку в обработчик события ProfileActivatedHandler,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Актуализировать схему событий,1.5,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,1.0,Task,BACKLOG,daily L3,OPEX
+Работа с табелем PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"Исправить документацию в части добавления пакета  acm-gpg-key при установке версии ОС ""Другая""",6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Release Серверы: автотесты,2.33333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[automation] Исследовать возможность запуска автотестов по тегу,4.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Подготовка и актуализация документации PRODUCT X.X.X,4.0,Story,OPEN,Проверка СЦ,CAPEX
+"[system-component] Добавить схему для события ""Актуализирован репозиторий""",4.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние задачи PRODUCT,1.0,Epic,OPEN,Ревью спринта,OPEX
+[frontend] Выделение Дистрибутивов в отдельный подраздел СЦ ,0.166666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Интеграция адаптера системной информации в сервисный слой,4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+[QA] RC X.X.X->X.X.X Тестирование Мин. обновление ОС с разной версией ОС,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[config] Сопоставление записей компьютеров с совпадающими fqdn,1.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Добавить валидацию описания для поля Description,2.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Создание ВМ на ОС X.X.X,6.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+API. Профиль управления ПО. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Master Коллекции (автотесты),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[API] Правила коллекции. Можно создать 51-е правило и 51-е условие правила,0.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,1.0,Task,BACKLOG,daily L3,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.0,Task,BACKLOG,Встреча с техническим менеджером продукта ALD Pro,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[Интеграция apiV2] Вкладка ""Параметры"" карточки профиля первичной установки ОС",2.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[frontend] Коллекции. Условия правила. В блоке условий правила поля Параметр и Оператор сравнения пропускают ввод латиницы,0.166666666666666,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Репозитории: ручной (Руслан),2.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Пользователи: автотесты (FireFox),7.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Изменить схему для события ""acm.repository.repository.updated.v2""",4.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Описать два варианта настройки bare-metal установки ОС: с вводом сетевого имени и без ввода сетевого имени,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[frontend] Корректировка тултипов Параметров профиля установки ОС,4.0,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Реализовать api test-framework по методам Профиля первичной установки ОС,2.33333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,8.0,Task,BACKLOG,"Обсуждение технических реализаций компонентов
+Обсуждение включения компонентов в планы на 2025
+",OPEX
+[system-component] Интеграция адаптера системной информации в сервисный слой,2.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,8.0,Task,BACKLOG,Обсуждение командой PRODUCT функций PRODUCT Q1- Q2 2025,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка схем хранения данных,1.33333333333333,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[config] Реализовать запрос /api/v2/config/profiles/configuration/{profile_uid}/computers/{minion_id},2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Административные задачи PRODUCT,2.5,Task,BACKLOG,"Актуализация статусов задач в Jira, заведение задач для релиза X.X.X",OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[API] Правила коллекции. Можно создать 51-е правило и 51-е условие правила,1.33333333333333,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+",OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[config] Реализовать обработчик события ""Получен результат выполнения профиля на миньоне""",1.75,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Release Пользователи: автотесты,2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+API. Коллекции. При пересчете коллекции в агент не отправляются события о добавленных/удаленных компьютерах,0.0833333333333333,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Исправление ПМИ (комментарии в документе),3.0,Subtask,BACKLOG,Подготовка правок в ПМИ,CAPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Работа с табелем PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Не отображаются коллекции в карточке профиля управления ПО и профиля минорного обновления ОС при назначении прав GLOBAL по категории ""Коллекции""   ",1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Сделать единообразным поведение иконок (i) в подсказках на карточках UI,4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+[QA] Формирование тест-кейсов и тестирование применения профиля управления ПО на компьютерах в коллекции,4.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",2.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Ревью пулл-реквестов,1.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать документацию сервисов BFT,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"[frontend] Разработать единую структуру папок, наименование компонентов и всех связанных с ними сущностей",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[system-component] Интеграция адаптера системной информации в сервисный слой,2.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Добавить схему для события ""Актуализирован репозиторий""",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Репозитории (ч.2): ручной API,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"[QA] Реализовать test-framework UI по вкладке ""Коллекции"" карточки компьютера",4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Ознакомление с архитектурой проекта,8.0,Task,BACKLOG,Доучивал и сдавался PERSON_NAME,CAPEX
+[QA] Смоук тест ручной: Обнаружение ПО ч1 RC X.X.X->X.X.X,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Тестирование обновления PRODUCT (X.X.X-->X.X.X),1.75,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Release. Доп. тестирование. Профили управления ПО. Автотесты,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты Коллекции RC X.X.X->X.X.X,2.16666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[backend] Профили управления ПО. Не зачищаются связи коллекций и профиля управления ПО в БД,0.166666666666666,Bug,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+Исследование Tantor DLH,1.16666666666666,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+API. Профиль минорного обновления ОС. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+[QA][system-component] Выделить базовый GitFS адаптер,1.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест ручной: Сегменты RC X.X.X->X.X.X,1.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты Пользователи RC X.X.X->X.X.X,0.666666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+"[system-component] Избавиться от неиспользуемых полей в таблице ""Computers""",2.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+"СЦ Правка раздела ""Репозитории ПО""",8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Подготовка и актуализация документации PRODUCT X.X.X,2.5,Story,OPEN,Вычитка и актуализация документации,OPEX
+Добавление даты последнего изменения состава коллекции,0.5,Story,OPEN,Работа над запросом TASK-ID,CAPEX
+Хардкод пароля Zabbix,4.0,Vulnerability,COMPLETED,Работа над запросом TASK-ID,OPEX
+Сбор статистики и анализ,4.5,Task,BACKLOG,"работал с гитом, дописал коментарий к TASK-ID",OPEX
+Работа с табелем PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Административные задачи PRODUCT,3.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Погружение и общения,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать документацию сервисов BFT,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Смоук тест Release Репозитории: Ручной,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"Адаптация, обучение сотрудников PRODUCT",1.5,Task,BACKLOG,Рассказ о продукте PRODUCT на стенде для новеньких аналитиков,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Анализ требований Лукойл,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[frontend] Сделать бьютифай json ошибки результата профиля ПО,1.0,Bug,DONE,Работа над запросом TASK-ID,OPEX
+API. Профиль минорного обновления ОС. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+[system-component] Исправить схему OOSDeploymentProfileSyncMessageSchema.,0.166666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[automation] Обработка пробела и имени в конвертации строки в словарь,5.0,Task,ANALYSIS,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка схем хранения данных,2.0,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,1.33333333333333,Subtask,DONE,"статус ""Ревью кода""",CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,0.666666666666666,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+[QA] Смоук тестирование: автотесты (результаты 37 спринта RFT),5.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",1.5,Task,BACKLOG,Изучение функционала PRODUCT 3ч.,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+[QA] Смоук автотесты Сегменты RC X.X.X->X.X.X,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Обогатить событие об изменении статуса компьютера полем segment_uid в модуле jobs,2.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,"Встреча с аналитиком (Сергей Клищ), обсуждение рабочих вопросов",OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Ознакомление с Графаной,OPEX
+"[system-component] Создать обработчик события ""Удалена конфигурация пакета""",1.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+"Вынести все часто используемые переводы из всех словарей в общий словарь main, удалить не используемые локали",0.166666666666666,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.16666666666666,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+"[frontend] Оптимизировать подгрузку элементов в дереве, для корректной работы поиска и пагинации",4.0,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+API. Компьютеры. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in ,0.5,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[QA] Тестирование API задания параметров в профиле первичной установки ОС,1.83333333333333,Task,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Доработка Behave UI по репозиториям (основная логика: репозитории+дистрибутивы+пакеты),3.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка концепции интеграции генератора форм с компонентами формы из Ant Design,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,2.0,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X ,8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[system-component] Изменить правила дебианизации пакета,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Исправить схему RepoConfigCreatedV2Schema. ,2.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Роли. Объединение демонов ролевки,4.0,Task,IN_REVISION,Работа над запросом TASK-ID,CAPEX
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,4.0,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Пользователи (ч3): ручной API,5.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+Административные задачи PRODUCT,0.5,Task,BACKLOG,Подготовка материалов по WebSSO (в составе ALD Pro),OPEX
+[QA] Реализовать api test-framework по методам Профиля первичной установки ОС,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Обновить стенд в облаке до X.X.X,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить метод просмотра пакетов репозитория GET */repositories/local/deb/{repository_uid}/packages,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[frontend] Изменение ссылок страницы ""Результаты"" профиля управления ПО и профиля минорного обновления",2.66666666666666,Task,ACCEPTANCE,"статус ""Разработка""",OPEX
+[QA] Смоук автотесты СЦ/Главное меню RC ч1 X.X.X->X.X.X,2.16666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Сбор статистики и анализ,3.0,Task,BACKLOG,"закончил работу по TASK-ID, TASK-ID, TASK-ID",OPEX
+[frontend] Пользователи/Наборы. Вк-ка Возможности. При открытии 2й страницы объектов категории и последующем открытии другой категории отображается 1я страница с данными 2ой,1.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+Сбор статистики и анализ,2.5,Task,BACKLOG,подготовка стенда acm X.X.X для предстоящей встречи,OPEX
+"[frontend] Коллекции, вкладка ""Профили"". Не отображается пагинация и не скроллится список объектов",4.0,Bug,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Актуализировать схему событий,8.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Лицензии: автотесты (FireFox),1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+API. Коллекции. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,2.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+",OPEX
+Исправить импорты StaleDataError внутри web модуля.,8.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Актуализировать схему событий,1.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+Сбор статистики и анализ,3.0,Task,BACKLOG,обзор заявок acm sirius,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Доработка Behave UI ACL по репозиториям (репозитории+дистрибутивы+пакеты),8.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,4.0,Bug,ACCEPTANCE,"статус ""Разработка""",CAPEX
+[QA] Регресс RC Компьютеры: ручной,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+API. Профиль минорного обновления ОС. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+Актуализировать документацию сервисов BFT,1.33333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Подготовить стенд PRODUCT X.X.X на ALSE X.X.X,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Release. Доп. тестирование Коллекции. Автотесты UI,2.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[automation] Поддержка автотестов,3.16666666666666,Task,DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+Другие работы,6.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Коллекции: Ручной,1.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Обсуждение задач на Q1-Q2 2025,OPEX
+[system-component] Убрать возможность установки пакетов из неподписанных репозиториев для профиля управления ПО,4.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+",OPEX
+[config]  добавить поле minionID в запрос GET /api/v2/config/computers/{computer_uid} ,0.5,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"[system-component] Избавиться от неиспользуемых полей в таблице ""Computers""",4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[system-component] Избавиться от неиспользуемых полей в таблице ""Computers""",4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[frontend] Профили управления ПО. Опечатка в названии вкладки в карточке профиля,1.33333333333333,Bug,ACCEPTANCE,"статус ""Разработка""",CAPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование негативных проверок test-framework API по профилям минорного обновления ОС,2.16666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,0.75,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[automation] Реализовать api steps по Профилю первичной установки ОС,1.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+API. Компьютеры. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in ,2.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+обновить acm-config-tool-minion для rc/vX.X.X,2.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X ,8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[frontend] Коллекции. Не меняются модальные окна в коллекции с назначенными профилями,0.166666666666666,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Добавить обработку события ""Актуализирован репозиторий"".",8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,0.166666666666666,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[system-component] Изменение представления параметров architectures & components в контрактах API,0.666666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Master Сегменты (ручной),1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Оптимизация и улучшение кода BACK X.X.X,1.0,Epic,OPEN,Работа над запросом TASK-ID,CAPEX
+"Обучение, курсы ",1.5,Task,BACKLOG,Выполнение пользовательского сценария при помощи proxmox,OPEX
+[QA] Смоук тест Release Профили мин. обновления ОС: Ручной,1.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+API. Компьютеры. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in ,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT,OPEX
+[management] Подгтовка Battle-карты PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка скрипта получение дельты,4.0,Task,CODE_REVIEW,"статус ""Ревью кода""",CAPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Актуализировать схему событий,1.5,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[devops] Добавление на стенды репозиторий ALD Pro,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Ревью пулл-реквестов,1.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Развернуть стенд локальной разработки,8.0,Task,BACKLOG,Разворачивал стенд,OPEX
+Актуализировать документацию сервисов BFT,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[system-component] Создание метода редактирования репозитория,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Ретро,OPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Ревью пулл-реквестов,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Итерация 3. Тестирование компьютеров PRODUCT X.X.X с ALD PRO X.X.X,4.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Административные задачи PRODUCT,2.0,Task,BACKLOG,Создание задач Jira для PRODUCT X.X.X,OPEX
+Создать тестовые данные на стенде RC X.X.X,6.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"Адаптация, обучение сотрудников PRODUCT",1.0,Task,BACKLOG,"Инструктаж по использованию Proxmox, ответы на вопросы, планирование следующих встреч и активностей",OPEX
+[QA][frontend] Реализовать кросс-переходы (итерация 2),5.5,Task,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Behave. Доработки. Поиск объекта по полному названию ,2.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[AL] Исследование возможностей SaltStack для установки Salt minion,8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+[automation] Доработка выборки объектов менее 3х символов при флаге deleted,3.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Исследование выполнением профиля обновление ОС (минорное обновление),8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Лицензии: автотесты,0.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.5,Task,BACKLOG,daily L3,OPEX
+[system-component] Перенести обработчик сохранения результата профиля из модуля компьютеров,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+"[QA] Реализовать test-framework UI по вкладке ""Коллекции"" карточки компьютера",2.33333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+Создать тестовые данные на стенде RC X.X.X,6.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.33333333333333,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование негативных проверок test-framework API по профилям минорного обновления ОС,2.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"[frontend] Исправить кросс переход и отображение Компьютеров в "" карточке Директории"" (Вкладка Компьютеры)",1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Наборы возможностей: автотесты (FireFox),2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Release. Доп. тестирование. Профили управления ПО. Автотесты,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Разработка схем хранения данных,0.666666666666666,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[QA] Интеграционное тестирование доменной авторизации PRODUCT X.X.X с ALD PRO X.X.X,2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Починить тесты синхронизации репозиториев,8.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[frontend] Исправить кросс переход и отображение Компьютеров в "" карточке Директории"" (Вкладка Компьютеры)",5.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 4),6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[config] Реализовать запрос /api/v2/config/profiles/configuration/{profile_uid}/computers/{minion_id},1.58333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[frontend] Оптимизировать подгрузку элементов в дереве, для корректной работы поиска и пагинации",8.0,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+[QA] Смоук тест Master Коллекции (ручной),4.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Обновить стенд в облаке до X.X.X,2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[automation] Удаление устаревших api steps,5.0,Task,DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили мин. обновления ОС: ручной,2.41666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Сбор статистики и анализ,2.5,Task,BACKLOG,начал изучать систему журналирования в aldpro (для TASK-ID),OPEX
+[QA] Смоук тестирование (ручное),1.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Убрать возможность установки пакетов из неподписанных репозиториев для профиля управления ПО,2.66666666666666,Subtask,ACCEPTANCE,"статус ""Анализ""",CAPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,5.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Master Компьютеры: автотесты,8.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.16666666666666,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[MD] Обновление СЦ X.X.X (2-я итерация),6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[MD] Обновление СЦ X.X.X (2-я итерация),2.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 1),8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[system-component] Внести доработку в job sync_pxe_bootloader,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Master Сегменты (ручной),2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[frontend] Сделать бьютифай json ошибки результата профиля ПО,3.25,Bug,DONE,"статус ""Разработка""",OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Наборы возможностей: ручной,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Прочие активности PRODUCT,2.0,Task,BACKLOG,"АСМ ""Итого года""",OPEX
+[automation] Поддержка автотестов ,2.0,Task,ANALYSIS,"Работа над запросом TASK-ID
+Актуализация по профилю минора 6279 - Кристина, шаг `создать связь профиля минорного обновления ОС {profile_params} и репозитория {repository_params} через API`",OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработать оптимизированную проверку валидации полей для форм,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Master Профили установки ОС (автотесты),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Разбор тест-кейса с установкой ОС на стенде master deb PRODUCT X.X.X,OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,демо 38 спринта,OPEX
+[API] Директории. 200 ОК при вызове метода на запрос получения последовательности объектов к директории с учетом связи с профилем минорного обновления ОС при передаче спец. символов,0.666666666666666,Bug,CANCELLED,"статус ""Разработка""",OPEX
+Ревью пулл-реквестов,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Формирование тест-кейсов и тестирование применения профиля управления ПО на компьютерах в коллекции,2.33333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,"Встреча с Игорем Шабариным (FE)
+1) Наработки ant design в портале ALD Pro
+2) Схема обработки ошибки 404 на портале PRODUCT",OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Обновить стенд в облаке до X.X.X,2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[automation] Доработка SSH step по добавлению пакета в репозиторий,1.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[automation] Реализовать ui steps по правилам коллекций,3.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[management] Подгтовка Battle-карты PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+[QA][frontend] Профили минорного обновления ОС. Дублируется дочерняя директория при обновлении страницы,2.33333333333333,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[config] Корректировка проверки прав в software profile и minor profile при отображении директорий назначения профиля,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+"[frontend] Реализовать тестовые локаторы на кнопку крестик ""Х""",4.0,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать схему событий,1.5,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Профили управления ПО: автотесты (FireFox),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Адаптировать config-tool states для rc/vX.X.X,8.0,Subtask,ANALYSIS,Работа над запросом TASK-ID,CAPEX
+[system-component] Убрать возможность установки пакетов из неподписанных репозиториев для профиля управления ПО,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT,OPEX
+Административные задачи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Ознакомление с Графаной,OPEX
+Актуализировать схему событий,2.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Профиль минорного обновления ОС: автотесты,3.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Отсутствует событие об активных профилях минорного обновления ОС при перезапуске agent-service,0.75,Bug,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,SR RFT по Спринт38,OPEX
+ВКС для общения,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Профили ОС (ручной),0.833333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Обучение и повышение квалификации,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Вынести все часто используемые переводы из всех словарей в общий словарь main, удалить не используемые локали",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать схему событий,8.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",4.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,0.5,Task,BACKLOG,Английский разговорный клуб,OPEX
+Внутренние встречи PRODUCT,5.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Тестирование обновления PRODUCT (X.X.X-->X.X.X),5.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[system-component] Запускать механизм синхронизации в рамках jobs,8.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+[config] Реализовать запрос /api/v2/config/profiles/configuration/{profile_uid}/computers,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Актуализировать test-framework API тест-кейсы по директориям/по профилям минорного обновления ОС,1.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[MD] Обновление СЦ X.X.X (2-я итерация),6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Release Профили установки ОС: автотесты,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",6.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+обновить acm-config-tool-minion для rc/vX.X.X,3.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Протестировать влияние обновления ОС с X.X.X до X.X.X на продукт,2.0,Task,IN_REVISION,Работа над запросом TASK-ID,OPEX
+"[frontend] Профили минорного обновления ОС. Во вкладке параметры в таблице ""Выбранные репозитории"" не отображается статус репозитория",1.33333333333333,Bug,WAITING_TESTING,"статус ""Разработка""",OPEX
+[frontend][Интеграция] Профиль минорного обновления. Изменение методов привязки/просмотра репозиториев,3.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование ACL Коллекций,3.66666666666666,Task,DONE,Работа над запросом TASK-ID,OPEX
+[QA][system-component] Актуализировать шаг стейт установки репозиториев для минорного обновления ОС добавлением gpg ключей,0.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Убрать возможность установки пакетов из неподписанных репозиториев для профиля управления ПО,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Развернуть стенд локальной разработки,8.0,Task,BACKLOG,Разворачивал стенд,OPEX
+Другие работы,1.0,Task,BACKLOG,звонок с коллегой из PRODUCT: обсуждение вопросов прошедшей встречи и подготовка ответов,OPEX
+[QA] Смоук тест ручной: Компьютеры RC X.X.X->X.X.X,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование интеграции PRODUCT X.X.X с ALD PRO,0.25,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Развернуть стенд локальной разработки,8.0,Task,BACKLOG,Разворачивал стенд,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+[automation] Добавить док-стринги в api steps,2.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC СЦ+меню АСМ: автотесты,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Наборы возможностей: автотесты (FireFox),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[backend] Обнаружение ПО. Можно создать запись обнаружения ПО с названием в один спец. символ.,2.0,Bug,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Другие работы,6.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,0.5,Task,BACKLOG,daily PRODUCT,OPEX
+[QA] Смоук тест Master Серверы АСМ (автотесты),2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+Разработка схем хранения данных,0.5,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование установки ОС,1.16666666666666,Task,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить метод просмотра пакетов репозитория GET */repositories/local/deb/{repository_uid}/packages,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Tantor DLH,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+"API. Формирование отчетов. Карточка лицензии. При отсутствии прав ACL на ""Чтение"" и при наличии прав по формированию отчетов у пользователя, есть возможность сформировать отчет и просмотреть его",0.666666666666666,Bug,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Разработка схем хранения данных,1.33333333333333,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[frontend] Сделать более контрастным текст в выводе ошибки Профиля управления ПО,0.5,Task,DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Сегменты: автотесты (FireFox),2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",5.0,Task,BACKLOG,Изучение использования виртуальных машин в proxmox,OPEX
+[QA] Release. Доп. тестирование обнаружения ПО. Автотесты.,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+API. Коллекции. 500 ошибка при создании/обновлении коллекции ввод более 256 символов,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,2.66666666666666,Subtask,DONE,"статус ""На тестировании""",CAPEX
+API. Коллекции. 500 ошибка при просмотре списка коллекций/при создании коллекции без имени,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тестирование (ручное),4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Создать степ на отвязку всех наборов возможностей от Пользователя,5.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Ошибки при обновлении с X.X.X до X.X.X,6.0,Task,IN_REVISION,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Коллекции: ручной API,0.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[API] Правила коллекции. Можно создать 51-е правило и 51-е условие правила,0.75,Bug,ACCEPTANCE,"статус ""Анализ""",CAPEX
+[system-component] Создание метода редактирования репозитория,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Убрать возможность установки пакетов из неподписанных репозиториев для профиля управления ПО,1.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[frontend] Профили управления ПО. Опечатка в названии вкладки в карточке профиля,1.33333333333333,Bug,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[automation] Удаление устаревших api steps,2.0,Task,DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили управления ПО (ч2): ручной API,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+API. Профиль управления ПО. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,8.0,Task,BACKLOG,"Обсуждение технических реализаций компонентов
+Обсуждение включения компонентов в планы на 2025
+",OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[API] Директории. 500 ошибка при удалении директории,2.0,Bug,BUILD_PREPARATION,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты Профили установки ОС ч1 RC X.X.X->X.X.X,4.16666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Ретро по последним спринтам разработки,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,"Встречи с коллегами, обсуждение ошибок, консультации и уточнения",OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Подготовка к демо 38 спринта,OPEX
+Внутренние встречи PRODUCT,5.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Реализовать тест-кейсы на проверку пользовательских ролей для разделов портала,8.0,Task,IN_REVISION,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,1.5,Task,BACKLOG,daily L3,OPEX
+[system-component] доработать контракт по работе с профилями,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Изменение метода просмотра репозитория,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Ознакомление с Графаной,OPEX
+[system-component] Внести доработку в job sync_pxe_bootloader,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,4.0,Subtask,DONE,"статус ""На тестировании""",CAPEX
+Нагрузочное тестирование сбора инвенторки (700 машин),4.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Обсуждение задач для PRODUCT 2025,OPEX
+ВКС для общения,0.5,Task,BACKLOG,daily PRODUCT,OPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+[QA] Исправить api steps очистки ACL и назначения прав,3.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование репозиториев в части работ с дистрибутивами,7.75,Task,DONE,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.0,Task,BACKLOG,daily L3,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Исправить схему RepositoryCreatedV2Schema,2.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Изменение адреса сервера ПУА в конфиге acm-config-tool-minion,1.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Рефакторинг методов с фильтрами uid_in /  uid_not_in,1.0,Story,OPEN,Работа над запросом TASK-ID,CAPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+[backend] Не приходят данные аппаратной инвентаризации либо приходят частично,1.16666666666666,Bug,BUILD_PREPARATION,"статус ""Анализ""",CAPEX
+[QA] Смоук тестирование: автотесты (результаты 37 спринта RFT),8.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Помощь коллеге,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT,OPEX
+[QA] Смоук тест ручной: Репозитории ПО RC X.X.X->X.X.X,6.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты СЦ/Главное меню RC ч2 X.X.X->X.X.X,0.0833333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Tantor DLH,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Актуализация ПМИ для PRODUCT X.X.X,4.0,Task,ACCEPTANCE,Вычитка и подготовка ПМИ для PRODUCT X.X.X,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Сбор статистики и анализ,7.0,Task,BACKLOG,разные работы со стендами aldpro и acm,OPEX
+CODEREV. Реализовать генерацию ключа gssapi,5.0,Vulnerability,COMPLETED,Работа над запросом TASK-ID,OPEX
+[system-component] Ошибка невозможности повторно создать запись компьютера,3.16666666666666,Bug,ACCEPTANCE,"статус ""Анализ""",OPEX
+"Обучение, курсы ",8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка схем хранения данных,0.666666666666666,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Компьютеры: автотесты,2.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[frontend] Ограничить кол-во вводимых при поиске символов 256,0.5,Task,CODE_REVIEW,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,1.5,Task,BACKLOG,daily L3,OPEX
+[management] Подгтовка Battle-карты PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+[system-component] Удалить блок с tenacity,2.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+API. Коллекции. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,2.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Собеседования PRODUCT,1.0,Task,BACKLOG,Собеседование Анна Кузнецова (системный аналитик в команду PRODUCT),OPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+"Обучение, курсы ",8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Исправить схему PackageDeletedV2Schema,2.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Профили установки ОС: автотесты (FireFox),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[config]  добавить поле minionID в запрос GET /api/v2/config/computers/{computer_uid} ,0.166666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Профили управления ПО: ручной,8.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Перенос cert-документации в rst,9.0,Task,COMPLETED,Работа над запросом TASK-ID,CAPEX
+[agent] Реализовать отправку событий по результатам профиля управления,1.75,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Сформировать инструкцию по введению PRODUCT в домен ALD Pro,6.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+Host Header Injection,3.0,Vulnerability,IN_REVISION,Работа над запросом TASK-ID,OPEX
+[config] Реализовать запрос /api/v2/config/profiles/configuration/{profile_uid}/computers,1.58333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Отпуск,8.0,Task,IN_PROGRESS,Работа над запросом TASK-ID,OPEX
+[QA]Сформировать общие шаги к тест кейсу PRODUCT-T5479,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование API на получение списка компьютеров c результатами выполнения профилей,2.16666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Переход на cmake,7.0,Task,COMPLETED,Работа над запросом TASK-ID,CAPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,0.5,Task,BACKLOG,daily PRODUCT,OPEX
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,4.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT,OPEX
+[frontend] Реализовать кросс-переходы в свзяанных таблицах (Настройка списка репо для профиля ОС),2.33333333333333,Task,DONE,Работа над запросом TASK-ID,CAPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] RC X.X.X->X.X.X Тестирование Мин. обновление ОС с разной версией ОС,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Страница Release PRODUCT X.X.X в Confluence,2.0,Task,BACKLOG,Подготовка ReleaseNotes для PRODUCT X.X.X,CAPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+"[frontend] Отображение minionID на вкладке ""Основное"" компьютера",1.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[management] Подгтовка презентаций PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Другие работы,8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[automation] Реализовать api test-framework steps по методам Сегментов,4.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Профили установки ОС: Ручной,1.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[config] Реализовать запрос /api/v2/config/profiles/configuration/{profile_uid}/computers,1.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование выполнением профиля обновление ОС (минорное обновление),8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Тестирование установки ОС,3.16666666666666,Task,DONE,Работа над запросом TASK-ID,OPEX
+API. Компьютеры. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in ,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Исправить схему OSDeploymentProfileActivatedMessageSchema.,0.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Тех.долг Сформировать недостающие тест-кейсы по сегментам,2.33333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук автотесты Профили установки ОС ч2 RC X.X.X->X.X.X,0.333333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили мин. обновления ОС: автотесты (FireFox),2.16666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[API] Правила коллекции. Можно создать 51-е правило и 51-е условие правила,2.0,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[backend] Шаги профиля управления ПО. 409 ошибка при вызове метода на изменение последовательности шагов с пустым списком,4.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+[automation] Удаление устаревших api steps,7.0,Task,DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[automation] Поддержка автотестов ,1.0,Task,ANALYSIS,поиск по короткому имени в базе (для Вовы),OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+[QA] Доп.Смоук тест Release Серверы: автотесты UI,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Release. Прогон автотестов по репозиториям ПО,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили управления ПО: автотесты (FireFox),2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Сбор статистики и анализ,1.0,Task,BACKLOG,"начал работу по TASK-ID, TASK-ID",OPEX
+[QA] Регресс RC Лицензии: ручной,5.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Актуализировать test-framework API тест-кейсы по работе с коллекцией,5.66666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Демонстрация PRODUCT внешним партнерам/заказчикам,3.0,Task,BACKLOG,Демо (мастер-класс) для ОТП Банка,OPEX
+Актуализировать документацию сервисов BFT,1.33333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Актуализация feature-сценариев по результатам смоук-прогона,3.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Работа с табелем PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[frontend] Разработать единую структуру папок, наименование компонентов и всех связанных с ними сущностей",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+"Адаптация, обучение сотрудников PRODUCT",1.5,Task,BACKLOG,"Демонстрация стенда PRODUCT X.X.X, рассказ о функциональности продукта для новеньких аналитиков",OPEX
+[QA] Тестирование fix процессора в инвенторке в X.X.X,2.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Интеграция адаптера системной информации в сервисный слой,4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+[management] Подготовка маркетинговой документации PRODUCT X.X.X,4.0,Task,ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,"Встречи с коллегами, обсуждение ошибок, консультации и уточнения",OPEX
+Дейли PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Перенос репозиториев с документацией в новый проект ,9.0,Task,COMPLETED,Работа над запросом TASK-ID,CAPEX
+[API] Директории. 500 ошибка при добавлении компьютера в добавленную директорию,0.333333333333333,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,2.66666666666666,Subtask,ACCEPTANCE,"статус ""Анализ""",OPEX
+Административные задачи PRODUCT,1.0,Task,BACKLOG,"Проритезация багов PRODUCT X.X.X
+Консультации QA",OPEX
+Разработка схем хранения данных,0.5,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Исследование Tantor DLH,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,4.0,Task,BACKLOG,Подготовка Jira задач/стори для PRODUCT X.X.X,OPEX
+[QA] Протестировать данные по процессору AMD в X.X.X,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[frontend] Исследование: нажатие на колесико мыши для открытия новой вкладки при кросс-переходе,2.66666666666666,Task,WAITING_TESTING,"статус ""Разработка""",OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Удалить схему RepositoryCreatedSuccessSchema,0.5,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Профиль мин. обновления ОС: ручной API,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[frontend]Обновление документации по Всплывающим подсказкам для категорий Репозиториев, Дистрибутивов и Пакетов ПО. ",8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.16666666666666,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Release. Доп. тестирование Репозитории и Пакеты ПО,8.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Разработка схем хранения данных,2.0,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,0.833333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Прочие активности PRODUCT,8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,4.0,Subtask,DONE,"статус ""На тестировании""",CAPEX
+"[system-component] Изменить схему для события ""acm.repo-config.repository.created.v2""",4.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+"Адаптация, обучение сотрудников PRODUCT",1.5,Task,BACKLOG,"Демонстрация стенда PRODUCT, рассказ о работе продукта для новеньких аналитиков",OPEX
+Внутренние встречи PRODUCT,0.25,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[system-component] Избавиться от неиспользуемых полей в таблице ""Computers""",2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,0.75,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+"Обучение, курсы ",8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Создать агрегатор RepoConfigDistributions,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[API] Профили установки ОС. Можно задать кастомные параметры с использованием спец. символов,1.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[QA]  Тестирование API по работе с правилами коллекций,5.66666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[API] Профили минорного обновления ОС. При удалении профиля минорного обновления ОС в выключенном состоянии с привязанным репозиторием не происходит зачистки связей с репозиторием,0.166666666666666,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Сделать единообразным поведение иконок (i) в подсказках на карточках UI,1.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Доработка Behave UI по репозиториям (основная логика: репозитории+дистрибутивы+пакеты),5.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить метод просмотра репозиториев GET */repositories/active,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[backend] Профили минорного обновления ОС. Не зачищаются связи с коллекциями в БД при удалении профиля,1.0,Bug,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Ошибка невозможности повторно создать запись компьютера,2.0,Bug,ACCEPTANCE,"статус ""Разработка""",OPEX
+FE. Коллекции. Не отображаются правила коллекции у пользователя с правами Global Read,0.25,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Пользователи (ч3): ручной API,2.16666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Нагрузочное тестирование обновления миньона,4.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Другие работы,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.16666666666666,Subtask,DEVELOPMENT,"статус ""Ревью кода""",CAPEX
+[system-component] Убрать возможность установки пакетов из неподписанных репозиториев для профиля управления ПО,2.66666666666666,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"[QA][system-component] отправка события ""Конфигурация Репозитория сменила статус""",2.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"Разработка CI\CD
+Разработка reprpepro astralinux-base-X.X.X
+Деббагинг Osdeployment
+Разработка стандарта на стендах
+Разработка фикса для postinstall osdeployment
+Разработка housekeeping Bamboo, очисти disabled веток
+Сопровождение rc
+Сопровождение release
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+",OPEX
+Актуализировать схему событий,0.5,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[API] Директории. 500 ошибка при удалении директории,1.0,Bug,BUILD_PREPARATION,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты Обнаружение ПО ч1 RC X.X.X->X.X.X,0.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Release. Доп. тестирование обнаружения ПО. Автотесты.,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Актуализация ПМИ X.X.X и X.X.X,6.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук автотесты Директории RC ч1 X.X.X->X.X.X,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] доработать контракт по работе с профилями,2.0,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[backend] Не приходят данные аппаратной инвентаризации либо приходят частично,0.833333333333333,Bug,BUILD_PREPARATION,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Адаптация, обучение сотрудников PRODUCT",1.0,Task,BACKLOG,Встреча итоги года ,OPEX
+Разработать оптимизированную проверку валидации полей для форм,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[frontend] Корректировка тултипов Параметров профиля установки ОС,1.66666666666666,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+[management] Подготовка маркетинговой документации PRODUCT X.X.X,2.0,Task,ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[frontend] Профили управления ПО. Опечатка в названии вкладки в карточке профиля,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Административные задачи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Другие работы,8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] RC X.X.X->X.X.X Тестирование Мин. обновление ОС с разной версией ОС,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Прочие активности PRODUCT,0.5,Task,BACKLOG,Проверка на стенде работы функции ввода сетевого имени при установке ОС,OPEX
+Обновить RC стенд АСМ X.X.X  до X.X.X,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,Работа над запросом TASK-ID,OPEX
+[QA] Формирование тест-кейсов API по дистрибутивам,5.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Сегменты: Ручной,4.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[management] Подготовка маркетинговой документации PRODUCT X.X.X,6.0,Task,ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+",OPEX
+Исследование GreenPlum,0.833333333333333,Subtask,ACCEPTANCE,"статус ""Анализ""",OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Погружение и общения,OPEX
+FE. Коллекции. Не отображаются правила коллекции у пользователя с правами Global Read,2.66666666666666,Bug,WAITING_TESTING,"статус ""Разработка""",CAPEX
+[system-component] Интеграция адаптера системной информации в сервисный слой,4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,0.75,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Исследование Tantor DLH,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Разработка схем хранения данных,0.5,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[system-component] доработать контракт по работе с профилями,2.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+"API. Компьютеры. 200 ОК при запросе данных аппаратной инвентаризации компьютера при валидном, но несуществующем uid компьютера",0.666666666666666,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Смоук автотесты Лицензии RC ч2 X.X.X->X.X.X,0.333333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Исследование GreenPlum,0.833333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA][frontend][Макет] Карточки создания/просмотра репозитория. Изменение валидации для поля comment,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Директории: автотесты (FireFox),5.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Итерация 3. Тестирование компьютеров PRODUCT X.X.X с ALD PRO X.X.X,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Добавить проверку уникальности всех элементов списков,3.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Разработка схем хранения данных,1.33333333333333,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+FE. Коллекции. Не отображаются правила коллекции у пользователя с правами Global Read,0.166666666666666,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Актуализировать test-framework API тест-кейсы по директориям/по профилям минорного обновления ОС,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Актуализировать test-framework API тест-кейсы по работе с правилами коллекций,5.66666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили управления ПО: автотесты (FireFox),1.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Обнаружение ПО: автотесты,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,2.66666666666666,Subtask,DONE,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[automation] Реализовать api steps по Профилю первичной установки ОС,7.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Удалить блок с tenacity,2.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Синхронизация по подготовке релиза PRODUCT X.X.X,OPEX
+[API] Правила коллекции. Можно создать 51-е правило и 51-е условие правила,1.33333333333333,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Ошибка невозможности повторно создать запись компьютера,2.0,Bug,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка схем хранения данных,2.0,Task,DEVELOPMENT,"статус ""Разработка""",CAPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+API. Коллекции. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,4.0,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[frontend] Правило обнаружения ПО. TypeError при отмене создания условия правила.,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[config] Корректировка ACL в профилях управления ПО и профилях минорного обновления ОС,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[frontend] Коллекции, вкладка ""Профили"". Не отображается пагинация и не скроллится список объектов",0.333333333333333,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[QA][system-component] Создать схему для события ""Компьютер зарегистрирован в сегменте""",1.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,4.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",4.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+"[QA][system-component] Добавить suite, components в /api/v2/repo-config/repositories/active",3.0,Task,CANCELLED,Работа над запросом TASK-ID,OPEX
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,4.0,Subtask,DONE,"статус ""На тестировании""",CAPEX
+[QA] Тестирование обновление версии миньона,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Доп.Смоук тест Release Компьютеры и профили управления ПО: автотесты UI,5.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Доп.Смоук тест Release Компьютеры и профили управления ПО: автотесты UI,2.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+[frontend] Пользователи/Наборы. Вк-ка Возможности. При открытии 2й страницы объектов категории и последующем открытии другой категории отображается 1я страница с данными 2ой,1.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"Разработка CI\CD
+Разработка reprpepro astralinux-base-X.X.X
+Деббагинг Osdeployment
+Разработка стандарта на стендах
+Разработка фикса для postinstall osdeployment
+Разработка housekeeping Bamboo, очисти disabled веток
+Сопровождение rc
+Сопровождение release
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+",OPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Актуализировать документацию сервисов BFT,1.33333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+ВКС для общения,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать схему событий,8.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,4.0,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+[QA] Release. Доп. тестирование Репозитории и Пакеты ПО,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Подключить мониторинг БД в Zabbix,6.0,Subtask,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,2.33333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,2.0,Bug,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+ВКС для общения,1.0,Task,BACKLOG,"PRODUCT, знакомство с продуктом",OPEX
+Провести рефакторинг тестов,2.0,Task,WAITING_RELEASE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",1.0,Task,BACKLOG,вводный курс по proxmox,OPEX
+[QA] Доп.Смоук тест Release Серверы: автотесты UI,2.33333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Директории (автотесты),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[automation] Исследовать возможность создания степов с передачей параметра if-match,5.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+"Обучение, курсы ",3.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тестирование: автотесты (результаты 37 спринта RFT),4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[automation] Доработка API steps явного задания имени сущности,6.0,Task,CODE_REVIEW,Работа над запросом TASK-ID,OPEX
+[management] Подгтовка Battle-карты PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[API] Профили установки ОС. Можно задать кастомные параметры с использованием спец. символов,3.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+"API. Компьютеры. 200 ОК при запросе данных аппаратной инвентаризации компьютера при валидном, но несуществующем uid компьютера",0.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актуализировать документацию сервисов BFT,0.75,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Тестирование репозиториев в части работ с дистрибутивами,7.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[QA]Актуализировать UI, API test-framework сценарии.",4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[API] Профили установки ОС. Можно задать кастомные параметры с использованием спец. символов,0.333333333333333,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Сегменты (автотесты),2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Профили установки ОС: ручной API,1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+API. Профиль минорного обновления ОС. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,2.66666666666666,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+[agent] Реализовать отправку событий по результатам профиля управления,1.41666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Спринт ревью GFT BFT,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,1.5,Task,BACKLOG,daily L3,OPEX
+"Участие в мероприятиях ГК ""Астра""",2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Внести исправления в формат json для загрузки правил обнаружения ПО,6.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Реализовать api test-framework сценарии по методам Сегментов,2.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Сегменты: ручной,3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Добавление параметра codename в метод списка репозиториев GET */repositories,0.166666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Переименовать hostname в minion_id,1.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[API] Профили управления ПО. 500 ошибка при попытке создания шага с указанием двух пробелов в указании пакетов ПО,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Создание виртуальных компьютеров для нагрузки (700 шт.),6.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.25,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование назначения возможностей по категории Коллекции,1.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+Разработка скрипта получение дельты,4.0,Task,CODE_REVIEW,"статус ""Ревью кода""",CAPEX
+[QA] Смоук тест Master Профили минорного обновления ОС (автотесты),4.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.16666666666666,Subtask,DEVELOPMENT,"статус ""Анализ""",CAPEX
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.33333333333333,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+[backend] Коллекции. 500 ошибка при невалидном заполнении фильтров в ручке просмотра списка коллекций,0.166666666666666,Bug,WAITING_TESTING,Работа над запросом TASK-ID,OPEX
+API. Коллекции. 500 ошибка при создании/обновлении коллекции ввод более 256 символов,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Добавить модуль inventory.py в .deb пакет,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,2.0,Bug,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[automation] Добавить док-стринги в api steps,7.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+[API] Лицензии. В отчёте и в пересчете лицензий учитываются удаленные компьютеры.,1.0,Bug,BACKLOG,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,2.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Ознакомление с Графаной,OPEX
+Актуализировать документацию сервисов BFT,1.08333333333333,Task,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[backend] Репозитории ПО. Ошибка 414 при получении информации о пакетах ПО с фильтром packages__not_in,3.0,Bug,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[QA][system-component] Создать схему события ""Ошибка удаления пакета""",1.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Репозитории (ч.1): ручной API,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тестирование: автотесты (результаты 37 спринта RFT),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+[QA] Смоук тест Master Сегменты (ручной),2.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+",OPEX
+[system-component] Отсутствует событие об активных профилях минорного обновления ОС при перезапуске agent-service,2.66666666666666,Bug,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+[API] Директории. 500 ошибка при добавлении компьютера в добавленную директорию,2.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Актуализировать схему событий,2.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка""",CAPEX
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Обнаружение ПО: Ручной,1.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[management] Подгтовка Battle-карты PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,2.0,Bug,ACCEPTANCE,"статус ""Разработка""",CAPEX
+"[frontend] Отображение minionID на вкладке ""Основное"" компьютера",4.0,Task,ACCEPTANCE,"статус ""Разработка""",CAPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 2),6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Директории: ручной API,2.5,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.16666666666666,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Обсуждение требований РБПО к PRODUCT,OPEX
+[system-component] Добавить проверку уникальности всех элементов списков,4.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Административные задачи PRODUCT,1.0,Task,BACKLOG,"Консультации, разбор почты, ответы по задачам Jira, ответы на вопросы команды",OPEX
+[config] Корректировка проверки прав в software profile и minor profile при отображении директорий назначения профиля,0.5,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+",OPEX
+[frontend] Коллекции. Правила коллекции. При удалении правила на UI происходит переход на страницу 404 страница не найдена,0.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,8.0,Task,BACKLOG,Стратегическая сессия ДСПО,OPEX
+Подготовка и актуализация документации PRODUCT X.X.X,5.5,Story,OPEN,Актуализация и подготовка документации,CAPEX
+"[system-component] Создать обработчик события ""Удалена конфигурация пакета""",2.5,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+Итерация 3. Тестирование доменной авторизации PRODUCT X.X.X с ALD PRO X.X.X,2.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+API. Профиль управления ПО. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 3),6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT,OPEX
+Разработать оптимизированную проверку валидации полей для форм,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Актуализировать схему событий,8.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"[QA][frontend][Интеграция][Макет] Карточка создания/отображения репозитория. Изменения входящих параметров, хардкод значений label",0.5,Task,CANCELLED,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Наборы возможностей: автотесты (FireFox),1.83333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов",OPEX
+"[frontend] Оптимизировать подгрузку элементов в дереве, для корректной работы поиска и пагинации",2.66666666666666,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Серверы: ручной API,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT,OPEX
+[system-component] Добавить проверку уникальности всех элементов списков,8.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+Корректировка механизма пересчета лицензий,0.5,Story,OPEN,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[management] Подгтовка прессрелиза PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[frontend][Интеграция][Карточка] Профиль минорного обновления ОС. Вкладка ""Результаты""",2.83333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"Разработка CI\CD
+Разработка reprpepro astralinux-base-X.X.X
+Деббагинг Osdeployment
+Разработка стандарта на стендах
+Разработка фикса для postinstall osdeployment
+Разработка housekeeping Bamboo, очисти disabled веток
+Сопровождение rc
+Сопровождение release
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+",OPEX
+Актуализировать схему событий,3.5,Subtask,DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+API. Компьютеры. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in ,8.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+API. Коллекции. 500 ошибка при создании/обновлении коллекции ввод более 256 символов,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"[СЦ] [frontend] Добавить статью ""Требования к управляемым компьютерам""",2.66666666666666,Task,WAITING_TESTING,"статус ""Разработка""",CAPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+"[system-component] Добавить обработку события ""Профиль удален"".",2.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Release Компьютеры: Ручной,4.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Завести учётные записи для аналитиков,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Запускать механизм синхронизации в рамках jobs,8.0,Subtask,DONE,Работа над запросом TASK-ID,CAPEX
+Разработка структуры моделей факт-измерений.,8.0,Task,BACKLOG,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Собеседования PRODUCT,1.0,Task,BACKLOG,"Собеседование (Шепелев Илья, системный аналитик PRODUCT)",OPEX
+[QA] Регресс RC Профили управления ПО: ручной,8.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Административные задачи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Другие работы,1.0,Task,BACKLOG,работал с гитом,OPEX
+[QA] Тестирование обновление версии миньона,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[system-component] Исправить схему PackageConfigDeletedV2Schema,2.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+[QA] Смоук тест Release Коллекции: автотесты,3.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+"[frontend] Профили минорного обновления ОС. Во вкладке параметры в таблице ""Выбранные репозитории"" не отображается статус репозитория",1.33333333333333,Bug,WAITING_TESTING,"статус ""Разработка""",OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Погружение и общения,OPEX
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+"[frontend]Актуализация документации по Валидациям форм на FE для категорий Репозиторий ПО (Форма репозитория, дистрибутива)",8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+"[frontend] Изменение ссылок страницы ""Результаты"" профиля управления ПО и профиля минорного обновления",5.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,"Обсуждение ""шедулинга"" и ""окон обслуживания"" для выполнения профиля управления на компьютерах клиентах",OPEX
+[AL] - DWH. Разработка размерной модели,8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID,CAPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 1),8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID,CAPEX
+[system-component] Исправить схему RepositoryCreatedV2Schema,1.5,Task,DONE,Работа над запросом TASK-ID,CAPEX
+"Обучение, курсы ",8.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование API по дистрибутивам,1.5,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Пользователи (ч2): ручной API,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование негативных проверок test-framework API по профилям минорного обновления ОС,1.16666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Регресс RC Обнаружение ПО: автотесты (FireFox),3.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,1.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID,CAPEX
+[QA] Регресс RC Репозитории: автотесты (FireFox),4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[API] Директории. 500 ошибка при удалении директории,1.5,Bug,BUILD_PREPARATION,Работа над запросом TASK-ID,OPEX
+[QA] Смоук автотесты Коллекции RC X.X.X->X.X.X,2.66666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование статусов репозиториев,8.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Актулизировать схему событий сервисов BFT на момент 36 спринта,0.75,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Синхронизация по задачам PRODUCT X.X.X (Кирилл Зареченец),OPEX
+[management] Текст-приглашение на вебинар PRODUCT X.X.X,6.0,Subtask,ANALYSIS,Работа над запросом TASK-ID,CAPEX
+[backend] Коллекции. 200 ОК при передаче в качестве параметра name в ручке просмотра списка коллекций одного символа,0.166666666666666,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+[QA] Release. Доп. тестирование Коллекции. Автотесты UI,5.83333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Актуализация feature-сценариев по результатам смоук-прогона,2.0,Task,DONE,Работа над запросом TASK-ID,OPEX
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Tantor DLH,0.833333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода""",OPEX
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Отсутствует событие об активных профилях минорного обновления ОС при перезапуске agent-service,0.166666666666666,Bug,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Тестирование выполнения Шагов профиля управления в части дистрибутивов,4.0,Task,ACCEPTANCE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Компьютеры: автотесты,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[QA] Смоук тест Master Лицензии (ручной),2.16666666666666,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+API. Директории. 200 OK при запросе на получение списка/информации/последовательности объектов к директории с учетом связи с профилями при передачи несуществующего uid ,8.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID,CAPEX
+ВКС для общения,0.5,Task,BACKLOG,daily PRODUCT,OPEX
+[QA] RC X.X.X->X.X.X Тестирование Мин. обновление ОС с разной версией ОС,4.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.33333333333333,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Сбор статистики и анализ,2.0,Task,BACKLOG,"продолжил работу по TASK-ID, TASK-ID, TASK-ID",OPEX
+"Адаптация, обучение сотрудников PRODUCT",1.0,Task,BACKLOG,Изучение документации и задач по RFT,OPEX
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка""",OPEX
+[QA] Смоук тест Master Обнаружение ПО (ручной),2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+Экстренная помощь вне процесса,1.0,Task,BACKLOG,разбирался с acm-стендом Павла Ермолаева,OPEX
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,0.75,Subtask,ACCEPTANCE,"статус ""Ревью кода""",CAPEX
+[QA] Смоук тест Master СЦ/Главное меню (автотесты),2.0,Subtask,DONE,Работа над запросом TASK-ID,OPEX
+[СЦ] Исправление СЦ для PRODUCT X.X.X (Часть 2),2.5,Task,ACCEPTANCE,"Вычитка СЦ, подготовка правок и комментариев",OPEX
+Ревью пулл-реквестов,2.33333333333333,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Разработать предварительную размерную модель аппаратной инвентаризации,1.33333333333333,Subtask,DEVELOPMENT,"статус ""Разработка""",CAPEX
+Внутренние встречи PRODUCT,2.5,Task,BACKLOG,Работа над запросом TASK-ID,OPEX
+Исследование Graphana,8.0,Task,DEVELOPMENT,Погружение и общения,OPEX
+[system-component] Изменение логики метода удаления репозитория,1.0,Task,DONE,Работа над запросом TASK-ID,CAPEX
+Административные задачи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID,OPEX

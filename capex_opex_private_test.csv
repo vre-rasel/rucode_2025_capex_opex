@@ -1,0 +1,315 @@
+task_subject,hours,task_type,task_status,work_description
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+Административные задачи PRODUCT,2.75,Task,BACKLOG,Подготовка задач для PRODUCT X.X.X
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Исправить импорты StaleDataError внутри web модуля.,8.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,"статус ""Разработка"""
+[QA] Смоук тест ручной: Профили управления ПО RC X.X.X->X.X.X,4.0,Subtask,DONE,Работа над запросом TASK-ID
+[devops] Разрешение неполадок в работе стендов,4.0,Task,DEVELOPMENT,Работа над запросом TASK-ID
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,1.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[system-component] Исправить схему RepositoryUpdatedV2Schema,1.0,Task,DONE,Работа над запросом TASK-ID
+Отключаются демоны для ролевой модели,1.5,Bug,WAITING_RELEASE,Работа над запросом TASK-ID
+[QA] Актуализация ACL test-framework UI по коллекциям,5.66666666666666,Task,DONE,Работа над запросом TASK-ID
+[QA] Смоук тест ручной: Обнаружение ПО ч2 RC X.X.X->X.X.X,0.25,Subtask,DONE,Работа над запросом TASK-ID
+[system-component] Ошибка невозможности повторно создать запись компьютера,2.16666666666666,Bug,ACCEPTANCE,"статус ""Разработка"""
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+[QA][system-component] Добавить валидацию к полю components,2.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+ВКС для общения,1.0,Task,BACKLOG,daily L3
+Другие работы,7.0,Task,BACKLOG,Работа над запросом TASK-ID
+"[Интеграция apiV2] Вкладка ""Параметры"" карточки профиля первичной установки ОС",5.83333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID
+Сбор статистики и анализ,4.5,Task,BACKLOG,изучать систему журналирования в aldpro (TASK-ID)
+[QA] Тестирование API по дистрибутивам,2.33333333333333,Task,ACCEPTANCE,Работа над запросом TASK-ID
+[backend] Не приходят данные аппаратной инвентаризации либо приходят частично,0.833333333333333,Bug,BUILD_PREPARATION,"статус ""Анализ"""
+[frontend] Коллекции. Условия правила. Некорректное название поля в блоке условий правила,0.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[system-component] Интеграция адаптера системной информации в сервисный слой,2.0,Task,ACCEPTANCE,"статус ""Разработка"""
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Установочная встреча с Tantor DLH
+[system-component] Изменение шаблонов и конфигурационных файлов,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] RC X.X.X->X.X.X Тестирование Мин. обновление ОС с разной версией ОС,1.0,Subtask,DONE,Работа над запросом TASK-ID
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,4.0,Bug,ACCEPTANCE,"статус ""Ревью кода"""
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+Создать тестовые данные на стенде RC X.X.X,1.5,Subtask,DONE,Работа над запросом TASK-ID
+[automation] Исправление test-framework step по проверке значения/сообщения в выпадающем списке,0.5,Task,DONE,Работа над запросом TASK-ID
+Разработка схем хранения данных,1.33333333333333,Task,DEVELOPMENT,"статус ""Разработка"""
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+[automation] реализовать Behave ui steps по проверке блокировки кнопок стрелок,1.0,Task,DONE,Работа над запросом TASK-ID
+Подготовка и актуализация документации PRODUCT X.X.X,3.0,Story,OPEN,Вычитка СЦ и подготовка комментариев и замечаний
+[system-component] Изменение шаблонов и конфигурационных файлов,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Регресс RC Компьютеры: ручной,1.5,Subtask,DONE,Работа над запросом TASK-ID
+"[system-component] Добавить обработку события ""Профиль удален"".",4.0,Subtask,DONE,Работа над запросом TASK-ID
+[frontend] Компьютеры. Привести к единому виду регулярное выражение hostname с BE,0.166666666666666,Bug,WAITING_TESTING,Работа над запросом TASK-ID
+"[system-component] Добавить схему на событие ""Деактивирован профиль минорного обновления ОС"".",0.0833333333333333,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+Актулизировать схему событий сервисов BFT на момент 36 спринта,2.0,Subtask,ACCEPTANCE,"статус ""Ревью кода"""
+[system-component] Исправить схему RepositoriesListMessageV2Schema.,2.0,Bug,DONE,Работа над запросом TASK-ID
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",2.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID
+"[frontend] Разработать единую структуру папок, наименование компонентов и всех связанных с ними сущностей",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID
+Актуализировать схему событий,2.5,Subtask,DEVELOPMENT,Работа над запросом TASK-ID
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID
+Правки СЦ по тексту и UI,3.91666666666666,Task,BUILD_PREPARATION,"статус ""Разработка"""
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"Разработка CI\CD
+Разработка reprpepro astralinux-base-X.X.X
+Деббагинг Osdeployment
+Разработка стандарта на стендах
+Разработка фикса для postinstall osdeployment
+Разработка housekeeping Bamboo, очисти disabled веток
+Сопровождение rc
+Сопровождение release
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+"
+"[frontend] Профили минорного обновления ОС. Во вкладке параметры в таблице ""Выбранные репозитории"" не отображается статус репозитория",4.08333333333333,Bug,WAITING_TESTING,"статус ""Разработка"""
+[QA] Регрессионное тестирование на RC,5.0,Task,ACCEPTANCE,Работа над запросом TASK-ID
+"Правка раздела ""Профили первичной установки ОС"" СЦ",8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID
+"[system-component] Добавить схему на событие ""Деактивирован профиль минорного обновления ОС"".",8.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+Исследование Tantor DLH,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода"""
+Нагрузочное тестирование X.X.X,5.0,Task,BACKLOG,Работа над запросом TASK-ID
+[system-component] Не приходит сообщение agent.computer.deleted.v3,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Регресс RC Лицензии: ручной API,1.5,Subtask,DONE,Работа над запросом TASK-ID
+[QA] Смоук тест Master Лицензии (автотесты),5.66666666666666,Subtask,DONE,Работа над запросом TASK-ID
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Дейли PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID
+[AL] Исследование возможностей SaltStack для установки Salt minion,8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID
+Разработка концепции интеграции генератора форм с компонентами формы из Ant Design,8.0,Task,WAITING_TESTING,"статус ""Разработка"""
+Внутренние встречи PRODUCT,0.666666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Регресс RC Наборы возможностей: ручной API,2.0,Subtask,DONE,Работа над запросом TASK-ID
+[API] Правила коллекции. Можно создать 51-е правило и 51-е условие правила,4.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Актуализировать test-framework API тест-кейсы по работе с коллекцией,2.16666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Регресс RC Профили управления ПО (ч2): ручной API,1.0,Subtask,DONE,Работа над запросом TASK-ID
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов"
+[management] Подгтовка Battle-карты PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Смоук тест Release Справочный центр/Главное меню: автотесты,1.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+"Обучение, курсы ",8.0,Task,BACKLOG,Работа над запросом TASK-ID
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,7.0,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Регресс RC Директории: ручной API,2.0,Subtask,DONE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Обновить стенд в облаке до X.X.X,2.0,Subtask,DONE,Работа над запросом TASK-ID
+[system-component] Не приходит сообщение acm.agent.computer.deleted.v3,0.5,Bug,ACCEPTANCE,"статус ""Разработка"""
+[backend] Обнаружение ПО. Можно создать запись обнаружения ПО с названием в один спец. символ.,0.5,Bug,BACKLOG,Работа над запросом TASK-ID
+Работа с табелем PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Доп.Смоук тест Release Компьютеры и профили управления ПО: автотесты UI,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID
+API. Директории. 200 OK при запросе на получение списка/информации/последовательности объектов к директории с учетом связи с профилями при передачи несуществующего uid ,8.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID
+[config] Реализовать запрос /api/v2/config/profiles/os-update/minor/{profile_uid}/computers,2.0,Task,ACCEPTANCE,"статус ""Ревью кода"""
+"[frontend] Коллекции, вкладка ""Профили"". Не отображается пагинация и не скроллится список объектов",0.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[frontend] Профили управления ПО. Опечатка в названии вкладки в карточке профиля,0.166666666666666,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Решение проблем на стендах
+Починка и приведение в порядок release стенда
+Ремонт Мониторинга
+Добавление database extension на стенды
+Подоготовка всех сервисов к  rc/vX.X.X
+Исследование  Астра X.X.X
+Исследование config-tool one dir concept
+
+"
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+[config] Корректировка ACL в профилях управления ПО и профилях минорного обновления ОС,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID
+[QA] Регресс RC Наборы возможностей: ручной,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Смоук тест Release Серверы: Ручной,1.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,0.5,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+"Адаптация, обучение сотрудников PRODUCT",1.0,Task,BACKLOG,"Установочная встреча с новыми системными аналитиками в PRODUCT (PERSON_NAME, Батьков Антон)"
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+[API] Профили установки ОС. Можно задать кастомные параметры с использованием спец. символов,2.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID
+[QA] Регресс RC Директории: ручной,1.83333333333333,Subtask,DONE,Работа над запросом TASK-ID
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Разработка"""
+[QA] Актуализация feature-сценариев по результатам смоук-прогона,3.0,Task,DONE,Работа над запросом TASK-ID
+Ревью пулл-реквестов,1.5,Task,BACKLOG,Работа над запросом TASK-ID
+Актуализировать схему событий,8.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+[system-component] Добавить проверку наличия записей о профиле в обработчики событий профиля минорного обновления,1.33333333333333,Subtask,ACCEPTANCE,"статус ""Разработка"""
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.08333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода"""
+Сбор статистики и анализ,2.5,Task,BACKLOG,работа со стендами acm
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+[frontend] Выделение Дистрибутивов в отдельный подраздел СЦ ,4.0,Task,ACCEPTANCE,"статус ""Разработка"""
+Обновить стенд в облаке до X.X.X,2.0,Subtask,DONE,Работа над запросом TASK-ID
+Административные задачи PRODUCT,4.0,Task,BACKLOG,Работа над запросом TASK-ID
+ВКС для общения,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Разработка концепции интеграции генератора форм с компонентами формы из Ant Design,8.0,Task,WAITING_TESTING,"статус ""Разработка"""
+[QA] Регресс RC Репозитории: ручной,7.5,Subtask,DONE,Работа над запросом TASK-ID
+[QA] Доп.Смоук тест Release Серверы: автотесты UI,4.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+"[frontend] Профили минорного обновления ОС. Во вкладке параметры в таблице ""Выбранные репозитории"" не отображается статус репозитория",0.333333333333333,Bug,WAITING_TESTING,Работа над запросом TASK-ID
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID
+Прочие активности PRODUCT,6.0,Task,BACKLOG,Подготовка и отладка стенда для демонстрации PRODUCT X.X.X
+"Вынести все часто используемые переводы из всех словарей в общий словарь main, удалить не используемые локали",8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,4.0,Subtask,DONE,"статус ""На тестировании"""
+API. Коллекции. Компьютеры. Дата обновления состава коллекции не меняется при событии добавления/удаления компьютера ,0.0833333333333333,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[automation] Восстановить работоспособность назначения набора на пользователя,1.0,Task,DONE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+ВКС для общения,0.5,Task,BACKLOG,daily PRODUCT
+[QA] Регресс RC Компьютеры: ручной,4.0,Subtask,DONE,Работа над запросом TASK-ID
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+Исследование применимости техстека для PRODUCT,4.0,Task,BACKLOG,"DSU
+Написание ADR
+Исследование применимости библиотек и компонентов"
+Внутренние встречи PRODUCT,5.0,Task,BACKLOG,Работа над запросом TASK-ID
+[system-component] Дополнить метод просмотра пакетов репозитория GET */repositories/local/deb/{repository_uid}/packages,8.0,Task,ACCEPTANCE,Работа над запросом TASK-ID
+Разработка схем хранения данных,1.33333333333333,Task,DEVELOPMENT,"статус ""Разработка"""
+[QA] Смоук тест Master Репозиториии и пакеты(автотесты),3.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+Прочие активности PRODUCT,2.0,Task,BACKLOG,Прогон RFT SR38
+"[system-component] Создать JOBS, выполняющий регистрацию пакетов",8.0,Subtask,DONE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Регресс RC Коллекции: автотесты (FireFox),2.16666666666666,Subtask,DONE,Работа над запросом TASK-ID
+Дейли PRODUCT,0.333333333333333,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Разбор с аналитиком (Артем Волынский) тестовых сценариев по назначению профиля на коллекции
+Сбор статистики и анализ,5.25,Task,BACKLOG,"начал работу по TASK-ID, TASK-ID, TASK-ID"
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Смоук тест Master Директории (автотесты),2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID
+ROCO OM2: Перевести модели и воркеры ролей на ОМ2,6.0,Task,IN_REVISION,Работа над запросом TASK-ID
+Разработка схем хранения данных,1.33333333333333,Task,DEVELOPMENT,"статус ""Разработка"""
+API. Профиль управления ПО. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID
+[system-component] Удалить схему RepositoriesListMessageV2Schema.,5.0,Task,WAITING_TESTING,Работа над запросом TASK-ID
+[frontend] Изменение обработки вкладки Основное и Параметры,4.0,Task,ACCEPTANCE,"статус ""Разработка"""
+Актуализация РА для PRODUCT X.X.X,4.0,Task,BACKLOG,Актуализация РА для PRODUCT X.X.X
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка"""
+[system-component] Исправить схему RepositoryDetailedSchema,1.0,Task,DONE,Работа над запросом TASK-ID
+Актуализация РП для PRODUCT X.X.X,5.0,Task,BACKLOG,Работа над запросом TASK-ID
+Сбор статистики и анализ,2.0,Task,BACKLOG,ревью запросов PRODUCT SIRIUS
+[backend] Не приходят данные аппаратной инвентаризации либо приходят частично,0.833333333333333,Bug,BUILD_PREPARATION,"статус ""На тестировании"""
+Ознакомление с архитектурой проекта,8.0,Task,BACKLOG,Доучивал и сдавался PERSON_NAME
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Сопровождение команды разработки в развертывании на стендах (в основном master-deb стенд), разработка автоматизации под новые требования
+Первоначальная разработка config-tool one dir concept
+
+
+"
+[system-component] Дополнить контракт ПУА механизмом обновлениия пакета acm-config-tool-minion ,1.08333333333333,Subtask,ACCEPTANCE,"статус ""Ревью кода"""
+Разработка концепции интеграции генератора форм с компонентами формы из Ant Design,8.0,Task,WAITING_TESTING,"статус ""Разработка"""
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+[automation] Реализовать step API работы с дистрибутивами/пакетами,7.0,Task,DONE,Работа над запросом TASK-ID
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Тестирование совместимости PRODUCT X.X.X с ALD PRO X.X.X (стенд в домене),8.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Собеседования PRODUCT,1.5,Task,BACKLOG,"Собеседование (Батьков Антон, системный аналитик в PRODUCT)"
+Сбор статистики и анализ,3.0,Task,BACKLOG,работал по TASK-ID
+[QA] Актуализация feature-сценариев по результатам смоук-прогона,3.0,Task,DONE,Работа над запросом TASK-ID
+Ревью пулл-реквестов,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+ВКС для общения,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Смоук тест Release Репозитории: Ручной,1.5,Subtask,DONE,Работа над запросом TASK-ID
+API. Компьютеры. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in ,2.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Смоук автотесты Профили управления ПО RC X.X.X->X.X.X,4.0,Subtask,DONE,Работа над запросом TASK-ID
+[QA] Регресс RC Сегменты: ручной,3.0,Subtask,DONE,Работа над запросом TASK-ID
+[QA] Смоук автотесты Профиль мин. обновления ОС RC X.X.X->X.X.X,3.0,Subtask,DONE,Работа над запросом TASK-ID
+Исследование Tantor DLH,0.833333333333333,Subtask,ACCEPTANCE,"статус ""Разработка"""
+Актуализировать CI/CD  python-template в связи с изменениями кода в основных сервисах.,4.0,Subtask,DONE,"статус ""На тестировании"""
+[config] Реализовать запрос /api/v2/config/profiles/configuration/{profile_uid}/computers/{minion_id},1.75,Task,ACCEPTANCE,Работа над запросом TASK-ID
+"Обучение, курсы ",2.0,Task,BACKLOG,Тренинг: Мечтать не вредно! Как правильно мечтать.
+[system-component] Ошибка невозможности повторно создать запись компьютера,2.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[system-component] Удалить блок с повторными попытками обработки RMQ сообщений через tenacity,0.5,Task,ACCEPTANCE,"статус ""Анализ"""
+ВКС для общения,2.0,Task,BACKLOG,АСМ X.X.X - демонстрация новой версии продукта
+ВКС для общения,1.0,Task,BACKLOG,Взаимодействие разработки и 3ЛП
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,1.5,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+ВКС для общения,1.0,Task,BACKLOG,daily L3
+[system-component] Исправить схему RepositoryUpdatedV2Schema,2.0,Task,DONE,Работа над запросом TASK-ID
+[config] Реализовать запрос /api/v2/config/profiles/os-update/minor/{profile_uid}/computers,1.41666666666666,Task,ACCEPTANCE,Работа над запросом TASK-ID
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+[system-component] Интеграция адаптера системной информации в сервисный слой,2.0,Task,ACCEPTANCE,"статус ""Ревью кода"""
+Внутренние встречи PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+Сбор статистики и анализ,3.0,Task,BACKLOG,изучал документацию по pxe/tftp для TASK-ID
+[management] Подгтовка презентаций PRODUCT X.X.X,6.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Сформировать API Тест-кейсы на метод получение инвентарных данных компьютера,5.5,Task,ACCEPTANCE,Работа над запросом TASK-ID
+[API] Коллекции. При удалении профиля объект коллекции игнорирует удаленные профили,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+"Адаптация, обучение сотрудников PRODUCT",1.58333333333333,Task,BACKLOG,Изучение демо ДВиС 
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,4.0,Bug,ACCEPTANCE,"статус ""Ревью кода"""
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+[backend] Профили минорного обновления ОС. Не зачищаются связи с коллекциями в БД при удалении профиля,0.166666666666666,Bug,BACKLOG,Работа над запросом TASK-ID
+Помощь коллеге,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+Сбор статистики и анализ,1.0,Task,BACKLOG,завершение работ по TASK-ID
+Устранение проблем в работе стендов,4.0,Task,DEVELOPMENT,Работа над запросом TASK-ID
+Создать скриптов обновления 1.1 -> 1.2,8.0,Task,DONE,Работа над запросом TASK-ID
+[automation] Реализовать steps API/DB по репозиториям и дистрибутивам,2.0,Task,ACCEPTANCE,Работа над запросом TASK-ID
+[backend] Шаги профиля управления ПО. 409 ошибка при передаче несуществующих uid в ручке изменения последовательности шагов,4.0,Bug,WAITING_TESTING,Работа над запросом TASK-ID
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+[QA] Регресс RC Наборы возможностей: ручной API,1.5,Subtask,DONE,Работа над запросом TASK-ID
+[QA] Регресс RC Профили управления ПО (ч1): ручной API,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID
+Актуализировать схему событий,3.0,Subtask,DEVELOPMENT,Работа над запросом TASK-ID
+[frontend][Интеграция/Карточка] Карточка пакета ПО дистрибутива,6.0,Task,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Смоук тест Master Пользователи (автотесты),7.0,Subtask,DONE,Работа над запросом TASK-ID
+"СЦ Правка раздела ""Репозитории ПО""",8.0,Task,WAITING_DEVELOPMENT,Работа над запросом TASK-ID
+[config] Внести исправления в команды link/unlink,0.166666666666666,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+[QA] Смоук тест ручной: Серверы RC X.X.X->X.X.X,1.0,Subtask,DONE,Работа над запросом TASK-ID
+Нагрузочное тестирование установки /удаления ПО (700 машин),8.0,Subtask,TESTING,Работа над запросом TASK-ID
+[QA] Смоук тест ручной: Коллекции RC X.X.X->X.X.X,1.0,Subtask,DONE,Работа над запросом TASK-ID
+[system-component] Формируется флаг trusted=true для репозитория обновления пакета миньона,4.0,Bug,ACCEPTANCE,"статус ""Ревью кода"""
+Внутренние встречи PRODUCT,1.0,Task,BACKLOG,"Обсуждение DWH, модуля отчетов PRODUCT, структуры данных в DWH"
+[system-component] Исправить схему OSDeploymentProfileChangedMessageSchema,0.5,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"CI|CD
+Meetings
+Консультация команды
+Решение проблем на стендах
+Починка и приведение в порядок release стенда
+Ремонт Мониторинга
+Добавление database extension на стенды
+Подоготовка всех сервисов к  rc/vX.X.X
+Исследование  Астра X.X.X
+Исследование config-tool one dir concept
+
+"
+Развернуть стенд локальной разработки,8.0,Task,BACKLOG,Разворачивал стенд
+[config]  добавить поле minionID в запрос GET /api/v2/config/computers/{computer_uid} ,0.25,Task,ACCEPTANCE,"статус ""Ревью кода"""
+Дейли PRODUCT,1.0,Task,BACKLOG,Работа над запросом TASK-ID
+Дейли PRODUCT,0.166666666666666,Task,BACKLOG,Работа над запросом TASK-ID
+Административные задачи PRODUCT,1.0,Task,BACKLOG,"Разбор почты, заполнение учета рабочего времени, актуализация задач в Jira"
+Разработка сервисов PRODUCT,8.0,Task,BACKLOG,"Разработка CI\CD
+Разработка reprpepro astralinux-base-X.X.X
+Деббагинг Osdeployment
+Разработка стандарта на стендах
+Разработка фикса для postinstall osdeployment
+Разработка housekeeping Bamboo, очисти disabled веток
+Сопровождение rc
+Сопровождение release
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+TASK-ID
+"
+Ознакомление с архитектурой проекта,8.0,Task,BACKLOG,Доучивал и сдавался PERSON_NAME
+"[AL] - Репозитории ПО. Создание/удаление/ репозитория, добавление/удаление пакетов. Подготовка документации",8.0,Task,WAITING_ANALYSIS,Работа над запросом TASK-ID
+Разработать оптимизированную проверку валидации полей для форм,8.0,Task,WAITING_TESTING,Работа над запросом TASK-ID
+"Адаптация, обучение сотрудников PRODUCT",2.0,Task,BACKLOG,"Знакомство с компанией , посещение Welcome day"
+API. Коллекции. Удаленные объекты отображаются при выполнении поиска через параметры uid__in/uid__not_in,1.0,Subtask,WAITING_TESTING,Работа над запросом TASK-ID
+[QA]Сформировать общие шаги к тест кейсу PRODUCT-T5479,3.0,Subtask,ACCEPTANCE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,2.0,Task,BACKLOG,Работа над запросом TASK-ID
+"Разработка функционала CI\CD, дебианизация сервисов",4.0,Task,WAITING_DEVELOPMENT,"статус ""Разработка"""
+Другие работы,4.0,Task,BACKLOG,Работа над запросом TASK-ID
+Актуализировать документацию сервисов BFT,2.0,Task,ACCEPTANCE,"статус ""Ревью кода"""
+Ревью пулл-реквестов,1.5,Task,BACKLOG,Работа над запросом TASK-ID
+[automation] Удаление устаревших api steps,6.0,Task,DEVELOPMENT,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Планерка GFT
+[system-component] Отсутствует событие об активных профилях минорного обновления ОС при перезапуске agent-service,0.333333333333333,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+[system-component] Отсылается событие о смене состава репозиториев для неактивного профиля минорного обновления ОС,8.0,Bug,ACCEPTANCE,Работа над запросом TASK-ID
+Внутренние встречи PRODUCT,0.5,Task,BACKLOG,Синхронизация по рабочим задачам с аналитиками RFT
+Обновить стенд в облаке до X.X.X,2.0,Subtask,DONE,Работа над запросом TASK-ID
+[QA] Смоук автотесты Компьютеры RC X.X.X->X.X.X,2.33333333333333,Subtask,DONE,Работа над запросом TASK-ID
+[system-component] Удалить блок с tenacity.,4.0,Task,WAITING_TESTING,Работа над запросом TASK-ID
+Подготовить стенд PRODUCT X.X.X на ALSE X.X.X,3.0,Subtask,DONE,Работа над запросом TASK-ID
+[QA] Доработка Behave UI по репозиториям (основная логика: репозитории+дистрибутивы+пакеты),8.0,Task,DONE,Работа над запросом TASK-ID
+Другие работы,3.0,Task,BACKLOG,Работа над запросом TASK-ID
